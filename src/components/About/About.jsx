@@ -14,16 +14,16 @@ export const About = () => {
               Hello, I&apos;m <span className={styles.custom_bold}>Ben Nguyen</span>! I build software end to end, from APIs and front ends to the pipelines and tests that keep them working, and lately a lot of what I build involves games.
             </p>
             <p>
-              At <span className={styles.custom_bold}>CACI</span>, where I'm a software quality engineer, I moved regression testing from manual to automated. I built the CI/CD pipeline that runs 200 smoke tests on every build, backed by a suite of 3,000+ Playwright tests, about 400 of which I wrote. I also write the Python interfaces that communicate with manufacturing equipment over TCP.
+              At <span className={styles.custom_bold}>CACI</span>, where I’m a software quality engineer, I moved regression testing from manual to automated. I built the CI/CD pipeline that runs 200 smoke tests on every build, backed by a suite of 3,000+ Playwright tests, about 400 of which I wrote. I also write the Python interfaces that communicate with manufacturing equipment over TCP.
             </p>
             <p>
-              In my free time I trained a reinforcement learning agent that beats bosses in Hollow Knight, wrote an NES emulator, and built a full-stack match tracker for Overwatch that reads scoreboards with a vision model. They're all on this site.
+              In my free time I trained a reinforcement learning agent that beats bosses in Hollow Knight, wrote an NES emulator, and built a full-stack match tracker for Overwatch that reads scoreboards with a vision model. They’re all on this site.
             </p>
             <p>
               I studied computer science at <span className={styles.custom_bold}>Carnegie Mellon</span> with a concentration in security and privacy, and was a teaching assistant and review division lead for 15-112. Before CACI I interned twice at <span className={styles.custom_bold}>FPT Software</span> as an AI engineer, working on embedding models for retail search and LLM-powered applications.
             </p>
             <p>
-              I'm most interested in software that has to behave reliably in the real world: autonomous systems, robotics and games.
+              I’m most interested in software that has to behave reliably in the real world: autonomous systems, robotics and games.
             </p>
           </div>
 
