@@ -6,10 +6,10 @@
     "startDate": "Jan 2026",
     "endDate": "Present",
     "experiences": [
-      "Developed automation testing framework for Spectrum monitoring system using Playwright",
-      "Built CI/CD pipeline with a self-hosted GitLab runner on a dedicated Linux server",
-      "Refactored legacy interfaces with manufacturing equipment to improve test reliability",
-      "Identified and verified 50+ bugs across multiple defense product lines"
+      "Developed Playwright test framework for a spectrum monitoring system (400 of 3,000+ tests)",
+      "Built CI/CD pipeline on a self-hosted GitLab runner, running 200 smoke tests per build",
+      "Refactored Python TCP interfaces to manufacturing equipment for test reliability",
+      "Identified and verified 100+ bugs across multiple defense product lines"
     ],
     "imageSrc": "history/caci.png",
     "link": "https://www.caci.com/"
@@ -21,9 +21,9 @@
     "startDate": "May 2024",
     "endDate": "Aug 2024",
     "experiences": [
-      "Analyzed and improved embedding models by 30% by generating high-quality training data",
-      "Engineered a program to translate PDF documents into any language using LLMs",
-      "Developed an LLM to transform user inputted text into workflows"
+      "Improved retail search embedding models by 30% with generated training data",
+      "Built an LLM-based PDF translator that preserves images and formatting",
+      "Built an LLM feature that turns plain-language requests into workflows"
     ],
     "imageSrc": "history/fpt.png",
     "link": "https://fptsoftware.com/"
@@ -35,8 +35,8 @@
     "startDate": "Dec 2023",
     "endDate": "Jan 2024",
     "experiences": [
-      "Labeled and annotated data for semantic search",
-      "Researched and presented benefits and drawbacks of traditional search engines vs. LLM-based search engines"
+      "Built a predictive model to detect fraudulent transactions",
+      "Researched and presented tradeoffs between traditional and LLM-based search engines"
     ],
     "imageSrc": "history/fpt.png",
     "link": "https://fptsoftware.com/"
@@ -48,9 +48,9 @@
     "startDate": "Jan 2022",
     "endDate": "Dec 2022",
     "experiences": [
-      "Led a review team providing feedback on homeworks, exams and class notes",
-      "Taught recitations, group sessions and office hours",
-      "Mentored students through a 3-week long term project"
+      "Led the review team for homework, exams and class notes",
+      "Taught recitations and group sessions of 25 students, plus weekly office hours",
+      "Mentored 12 students through 3-week, 1,000+ line term projects"
     ],
     "imageSrc": "history/112.png",
     "link": "https://www.cs.cmu.edu/~112/"
