@@ -22,12 +22,6 @@
     margin-top: 14px;
 }
 
-.experienceImage {
-    max-width: 35%;
-    width: auto;
-    height: auto;
-}
-
 img {
     object-fit: contain;
 }
@@ -127,10 +121,6 @@ img {
     .history {
         width: 100%;
         gap: 18px;
-    }
-
-    .experienceImage {
-        display: none;
     }
 
     .historyItem {
