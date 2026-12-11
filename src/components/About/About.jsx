@@ -26,36 +26,6 @@ export const About = () => {
               I’m most interested in software that has to behave reliably in the real world: autonomous systems, robotics and games.
             </p>
           </div>
-
-          {/* <ul className={styles.aboutItems}>
-                    <li className={styles.aboutItem}>
-                        <img src={getImageUrl('about/cursorIcon.png')} alt='Cursor Icon'/>
-                        <div className={styles.aboutItemText}>
-                            <h3>Croaker</h3>
-                            <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-                            </p>
-                        </div>
-                    </li>
-                    <li className={styles.aboutItem}>
-                        <img src={getImageUrl('about/serverIcon.png')} alt='Server Icon'/>
-                        <div className={styles.aboutItemText}>
-                            <h3>Sobber</h3>
-                            <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-                            </p>
-                        </div>
-                    </li>
-                    <li className={styles.aboutItem}>
-                        <img src={getImageUrl('about/uiIcon.png')} alt='UI Icon'/>
-                        <div className={styles.aboutItemText}>
-                            <h3>Fired</h3>
-                            <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-                            </p>
-                        </div>
-                    </li>
-                </ul> */}
         </div>
         <div className={styles.col}>
           <h2 className={styles.title}>Skills</h2>
