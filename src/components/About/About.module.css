@@ -34,6 +34,15 @@
     width: 35%;
 }
 
+.aboutItems {
+    color: var(--color-text);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 80%;
+    font-size: 25px;
+}
+
 .custom_bold {
     color: var(--color-text-bold);
     font-weight: bold;
@@ -107,6 +116,11 @@
 
     .aboutImage {
         display: none;
+    }
+
+    .aboutItems {
+        margin-top: 29px;
+        width: 100%;
     }
 }
 

@@ -42,29 +42,31 @@ export const ProjectPage = () => {
           alt={`Image of ${title}`}
           className={styles.heroImage}
         />
+        {(source || demo) && (
+          <div className={styles.links}>
+            {source && (
+              <a
+                className={styles.sourceLink}
+                href={source}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Source
+              </a>
+            )}
+            {demo && (
+              <a
+                className={styles.demoLink}
+                href={demo}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Demo
+              </a>
+            )}
+          </div>
+        )}
         <ProjectContent slug={slug} fallback={description} />
-        <div className={styles.links}>
-          {source && (
-            <a
-              className={styles.sourceLink}
-              href={source}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Source
-            </a>
-          )}
-          {demo && (
-            <a
-              className={styles.demoLink}
-              href={demo}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Demo
-            </a>
-          )}
-        </div>
         <Link to="/projects" className={styles.back}>
           &larr; Back to projects
         </Link>

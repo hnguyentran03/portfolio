@@ -48,6 +48,15 @@ describe("ProjectPage", () => {
     }
   });
 
+  it("places the Source and Demo links directly below the image, before the description", () => {
+    renderAt("/projects/alpha");
+    const image = screen.getByRole("img", { name: "Image of Alpha Project" });
+    const source = screen.getByRole("link", { name: "Source" });
+    const description = screen.getByText("Alpha description");
+    expect(image.compareDocumentPosition(source) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(source.compareDocumentPosition(description) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
   it("hides links whose URL is an empty string", () => {
     renderAt("/projects/beta");
     expect(screen.queryByRole("link", { name: "Source" })).not.toBeInTheDocument();

@@ -9,7 +9,7 @@ export const About = () => {
       <div className={styles.content}>
         <div className={styles.col}>
           <h2 className={styles.title}>About</h2>
-          <div className={`${styles.aboutItems} ${styles.aboutItemText}`}>
+          <div className={styles.aboutItems}>
             <p>
               Hello, I&apos;m <span className={styles.custom_bold}>Ben Nguyen</span>! I build software end to end, from APIs and front ends to the pipelines and tests that keep them working, and lately a lot of what I build involves games.
             </p>
